@@ -577,8 +577,48 @@
         </div>
     </section>
 
+    <!-- FEATURED ACHIEVEMENT -->
+<section id="featured" class="section">
+    <p class="section-tag">FEATURED</p>
+    <h2>Featured <span class="gradient-text">Achievement</span></h2>
+
+    <div class="contact-card">
+        <img src="super-dream-team.webp"
+     alt="Super Dream Team shortlist with my name highlighted"
+     style="width: 100%; max-width: 800px; border-radius: 12px; margin-bottom: 20px;">
+        <h3>🚀 Super Dream Team — Shortlisted</h3>
+        <p>
+            Proud to be shortlisted for the Super Dream Team at
+            Sathyabama Institute of Science and Technology, standing
+            among <strong>199 selected students</strong>.
+        </p>
+    </div>
+</section>
+
     <!-- CONTACT -->
     <section id="contact" class="section">
+        <!-- LANGUAGES -->
+<section id="languages" class="section">
+    <p class="section-tag">LANGUAGES</p>
+    <h2>Language <span class="gradient-text">Proficiency</span></h2>
+
+    <div class="contact-card">
+        <div class="language-item">
+            <h3>🇮🇳 Tamil</h3>
+            <p>Native or Bilingual Proficiency</p>
+        </div>
+
+        <div class="language-item">
+            <h3>🇬🇧 English</h3>
+            <p>Full Professional Proficiency</p>
+        </div>
+
+        <div class="language-item">
+            <h3>🇩🇪 German</h3>
+            <p>Elementary Proficiency · Duolingo Level 8+</p>
+        </div>
+    </div>
+</section>
 
         <p class="section-tag">LET'S CONNECT</p>
         <h2>Contact <span class="gradient-text">Me</span></h2>
@@ -605,11 +645,28 @@
     </section>
 
     <!-- FOOTER -->
-    <footer>
-        <p>© 2026 ShenuOS | Designed & Built by Shenthan 💜</p>
-    </footer>
+<footer>
+    <p>© 2026 ShenuOS | Designed & Built by Shenthan S K S</p>
 
-    <script src="script.js"></script>
+    <p class="last-updated">
+        Last Updated:
+        <span id="last-updated">Loading...</span>
+    </p>
+</footer>
+
+<!-- LAST UPDATED SCRIPT -->
+<script>
+    document.getElementById("last-updated").textContent =
+        new Date(document.lastModified).toLocaleDateString("en-IN", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+        });
+</script>
+
+<!-- MAIN SCRIPT -->
+<script src="script.js"></script>
 
 </body>
 </html>
+    
