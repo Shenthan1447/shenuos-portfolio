@@ -429,3 +429,15 @@ footer {
         padding: 25px;
     }
 }
+@media (max-width: 600px) {
+    .skills-grid,
+    .skills-grid .skill-card {
+        opacity: 1 !important;
+        visibility: visible !important;
+        display: grid;
+    }
+
+    .skills-grid .skill-card {
+        display: block;
+    }
+}
