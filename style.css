@@ -441,3 +441,34 @@ footer {
         display: block;
     }
 }
+/* ACHIEVEMENT CERTIFICATES */
+
+.certificate-preview {
+    margin: 25px auto 10px;
+    text-align: center;
+}
+
+.certificate-preview a {
+    display: inline-block;
+}
+
+.certificate-preview img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border: 1px solid #35354a;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.certificate-preview img:hover {
+    transform: scale(1.04);
+    border-color: var(--cyan);
+}
+
+.certificate-preview p {
+    color: var(--cyan);
+    font-size: 14px;
+    margin-top: 10px;
+}
